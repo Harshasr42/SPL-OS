@@ -1,6 +1,8 @@
-# Nexora
+# Nexora · SPL-OS
 
-Nexora is a browser-based life command center with a clean dashboard for tasks, expenses, habits, profile management, smart suggestions, and live monitoring alerts.
+A local dashboard for tasks, expenses, and habits. The web app uses a Node backend and SQLite so entries persist after a refresh. The [original Java console prototype](#legacy-java-prototype) remains in the same repository.
+
+**Try it:** Create a task, set a due date, and mark it done. Refresh to see that the change was saved. The browser-based monitoring is a simulation, not an unattended alert service.
 
 ## Web App Features
 
@@ -12,9 +14,10 @@ Nexora is a browser-based life command center with a clean dashboard for tasks, 
 - Advanced rule-based suggestion engine
 - Background monitoring simulation using timed browser loops
 
-## Launch The Full-Stack App
+## Launch the web app locally
 
-```powershell
+```bash
+npm install
 npm start
 ```
 
